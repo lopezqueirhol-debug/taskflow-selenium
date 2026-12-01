@@ -1,0 +1,16 @@
+{
+  "name": "taskflow-selenium",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Selenium test suite for taskflow",
+  "scripts": {
+    "test": "mocha \"tests/**/*.test.js\" --reporter mochawesome --reporter-options reportDir=reports/mochawesome-report,reportFilename=taskflow-selenium-report,html=true,json=true,overwrite=true",
+    "test:smoke": "mocha tests/smoke.test.js --reporter mochawesome --reporter-options reportDir=reports/mochawesome-report,reportFilename=smoke-report,html=true,json=true,overwrite=true"
+  },
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.7.3",
+    "mochawesome": "^7.1.3",
+    "selenium-webdriver": "^4.25.0"
+  }
+}
