@@ -2,6 +2,26 @@
 
 Suite de pruebas end-to-end para `taskflow` con Selenium WebDriver, Mocha, Chai y mochawesome.
 
+## Clonación
+
+Clonar ambos repositorios como hermanos:
+
+```bash
+git clone https://github.com/lopezqueirhol-debug/taskflow.git
+git clone https://github.com/lopezqueirhol-debug/taskflow-selenium.git
+cd taskflow-selenium
+npm install
+```
+
+Para actualizar clones existentes:
+
+```bash
+git -C ../taskflow pull origin main
+git pull origin main
+```
+
+Los comandos de ejecución asumen que `taskflow` y `taskflow-selenium` están clonados en el mismo directorio padre.
+
 ## Requisitos
 
 - Node.js 18 o superior.
@@ -17,12 +37,12 @@ npm install
 ## Ejecución de la aplicación
 
 ```bash
-cd ../Taskflow/taskflow/server
+cd ../taskflow/server
 npm start
 ```
 
 ```bash
-cd ../Taskflow/taskflow/client
+cd ../taskflow/client
 npm run dev
 ```
 
